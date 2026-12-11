@@ -6,6 +6,7 @@
 !/discussion/
 !/homework/
 !/project/
+!/project-materials/
 
 # Keep only weekly discussion questions.
 /discussion/*

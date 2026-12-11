@@ -1,0 +1,11 @@
+[EN-reg] ext=0 best={'model__alpha': np.float64(0.07847599703514607), 'model__l1_ratio': 0.7} score=0.0072 edge=None
+reg time 11.960164546966553
+gbr {'model__learning_rate': 0.02, 'model__max_leaf_nodes': 7, 'model__min_samples_leaf': 100} -0.012861238365828842
+[EN-clf] ext=0 best={'estimator__model__C': np.float64(0.02310129700083159), 'estimator__model__l1_ratio': 1.0} score=0.6424 edge=None
+clf time 17.720764875411987
+gbc {'estimator__model__learning_rate': 0.02, 'estimator__model__max_leaf_nodes': 7, 'estimator__model__min_samples_leaf': 100} 0.6389382827288012
+done
+
+real	11m37.435s
+user	21m59.789s
+sys	0m7.041s

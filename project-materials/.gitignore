@@ -1,0 +1,12 @@
+# Large or local-only files (recreated by run_all.sh)
+data/
+.venv/
+__pycache__/
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.fls
+report/*.fdb_latexmk
+report/*.pdf
