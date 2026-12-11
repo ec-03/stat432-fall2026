@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+scikit-learn
+statsmodels
+matplotlib
+requests
+tqdm
+jinja2
